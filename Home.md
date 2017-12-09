@@ -6,4 +6,4 @@ Neuro is an API created by jobro13 and another contributor which can be used to 
 # Articles / Pages
 You can find all articles / pages related to tutorials below:
 
-[Getting Started](GettingStarted) -- **TODO**
+[Getting Started](Getting-Started-(Part-1))
